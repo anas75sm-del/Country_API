@@ -1,0 +1,14 @@
+.container{
+    height:800px;
+    width:600px;
+    background-color: aliceblue;
+    border-radius:15px;
+    margin:auto;
+    padding:30px;
+    box-sizing: border-box;
+}
+.country-details{
+    height:500px;
+    width:350px;
+    border:1px solid black;
+}

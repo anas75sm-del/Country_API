@@ -1,0 +1,52 @@
+.country-details {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    border: none;
+}
+
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+input {
+    height: 18px;
+    width: 150px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(56, 56, 56);
+}
+
+button {
+    height: 25px;
+    width: 70px;
+    border-radius: 10px;
+    border: 1px solid rgb(80, 80, 80);
+    margin-left: 5px;
+    background-color: rgb(61, 152, 255);
+    color: white;
+    cursor: pointer;
+}
+
+.borders {
+    margin-top: 20px;
+    max-width: 400px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.border {
+    border-radius: 15px;
+    height: 32px;
+    width: 58px;
+    padding: 7px;
+    background-color: rgb(39, 114, 228);
+    color: white;
+    box-sizing: border-box;
+    text-align: center;
+    cursor: pointer;
+}
